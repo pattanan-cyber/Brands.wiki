@@ -54,6 +54,7 @@ this service can show data by searching to the user add and delete data about br
 
 
 ## Example
+
 all_brands
 Request : GET /api/all_brands
 Header : Content-type: application/json
@@ -77,6 +78,47 @@ Response : status code 200
         "category": "Media and Entertainment",
         "Rank_change": "1",
         "origin": "US"
+    }, 
+  
+    ...
+]
+
+```
+
+get brand by id
+Request : GET /api/ads/{brand}
+Header : Content-type: application/json
+Response : status code 200
+Parameter : name of brands
+
+```
+
+[    
+    {
+        "brand": "Toyota", 
+        "year": "2018",
+        "url": "https://superbowl-ads.com/good-odds-toyota/",
+        "youtube_url": "https://wwwow.youtube.com/watch?v=zeBZvwYQ-hA",
+        "funny": "False",
+        "show_product_quickly": "False",
+        "patriotic": "False"
+        "celebrity": "False",
+        "danger": "False",
+        "animals": "False"
+        "ause_sex": "False"
+    }, 
+    { 
+        "brand": "Bud Light", 
+        "year": "2020",
+        "url": "https://superbowl-ads.com/2020-bud-light-seltzer-inside-posts-brain/",
+        "youtube_url": "https://www.youtube.com/watch?v=nbbp0VW7z8w",
+        "funny": "True",
+        "show_product_quickly": "True",
+        "patriotic": "False"
+        "celebrity": "True",
+        "danger": "True",
+        "animals": "False"
+        "ause_sex": "False"
     }, 
   
     ...
