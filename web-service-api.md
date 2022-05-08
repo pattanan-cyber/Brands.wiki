@@ -54,4 +54,31 @@ this service can show data by searching to the user add and delete data about br
 
 
 ## Example
+all_brands
+Request : GET /api/all_brands
+Header : Content-type: application/json
+Response : status code 200
 
+'''
+
+[    
+    {
+        "brand": "APPLE", 
+        "value": "611997",
+        "change": "74%",
+        "category": "Consumer Technology",
+        "Rank_change": "0",
+        "origin": "US"
+    }, 
+    { 
+        "brand": "GOOGLE", 
+        "value": "457998",
+        "change": "42%",
+        "category": "Media and Entertainment",
+        "Rank_change": "1",
+        "origin": "US"
+    }, 
+  
+    ...
+]
+'''
