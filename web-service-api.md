@@ -58,10 +58,11 @@ application/json
 
 ## Example
 
-all_brands
+show all brands
+
 Request : GET /api/all_brands
-Header : Content-type: application/json
-Response : status code 200
+
+Response : status code 200 : Success
 
 ```
 
@@ -89,9 +90,11 @@ Response : status code 200
 ```
 
 get brand by name
+
 Request : GET /api/ads/{brand}
-Header : Content-type: application/json
-Response : status code 200
+
+Response : status code 200 : Success
+
 Parameter : name of brands
 
 ```
