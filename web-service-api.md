@@ -2,6 +2,9 @@ this service can show data by searching to the user add and delete data about br
 
 ## Common Components
 
+application/json
+
+
 ## Response Status Codes
 
 
@@ -85,7 +88,7 @@ Response : status code 200
 
 ```
 
-get brand by id
+get brand by name
 Request : GET /api/ads/{brand}
 Header : Content-type: application/json
 Response : status code 200
@@ -125,3 +128,9 @@ Parameter : name of brands
 ]
 
 ```
+
+
+
+
+
+
