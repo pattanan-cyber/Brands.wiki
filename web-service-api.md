@@ -113,20 +113,6 @@ Parameter : name of brands
         "animals": "False"
         "ause_sex": "False"
     }, 
-    { 
-        "brand": "Bud Light", 
-        "year": "2020",
-        "url": "https://superbowl-ads.com/2020-bud-light-seltzer-inside-posts-brain/",
-        "youtube_url": "https://www.youtube.com/watch?v=nbbp0VW7z8w",
-        "funny": "True",
-        "show_product_quickly": "True",
-        "patriotic": "False"
-        "celebrity": "True",
-        "danger": "True",
-        "animals": "False"
-        "ause_sex": "False"
-    }, 
-  
     ...
 ]
 
