@@ -4,7 +4,8 @@ this service can show data by searching to the user add and delete data about br
 
 ## Response Status Codes
 
-1xx Informational
+
+### 1xx Informational
 
 100 Continue
 
@@ -12,7 +13,8 @@ this service can show data by searching to the user add and delete data about br
 
 102 Processing
 
-2×× Success
+
+### 2×× Success
 
 200 OK
 
@@ -22,11 +24,13 @@ this service can show data by searching to the user add and delete data about br
 
 203 Non-authoritative Information
 
-3×× Redirection
+
+### 3×× Redirection
 
 302 Found
 
-4×× Client Error
+
+### 4×× Client Error
 
 400 Bad Request
 
@@ -34,7 +38,8 @@ this service can show data by searching to the user add and delete data about br
 
 404 Not Found
 
-5×× Server Error
+
+### 5×× Server Error
 
 500 Internal Server Error
 
@@ -45,6 +50,7 @@ this service can show data by searching to the user add and delete data about br
 503 Service Unavailable
 
 599 Network Connect Timeout Error
+
 
 
 ## Example
