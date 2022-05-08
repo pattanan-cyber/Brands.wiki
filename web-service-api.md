@@ -59,7 +59,7 @@ Request : GET /api/all_brands
 Header : Content-type: application/json
 Response : status code 200
 
-'''
+```
 
 [    
     {
@@ -81,4 +81,5 @@ Response : status code 200
   
     ...
 ]
-'''
+
+```
